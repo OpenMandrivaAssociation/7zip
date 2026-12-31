@@ -1,6 +1,6 @@
 %define undotted_version %(echo %{version} |sed -e 's,\\\.,,g')
 Name: 7zip
-Version: 26.06
+Version: 26.07
 Release: 1
 # 7-zip.org/a stopped publishing the source archive with 26.06.
 Source0: https://github.com/ip7z/7zip/releases/download/%{version}/7z%{undotted_version}-src.tar.xz
